@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1 id="name"><i class="fas fa-code"></i> Swaraj Ashok Marathe</h1>
+  <nav>
+    <a href="#about"><i class="fas fa-user"></i> About</a>
+    <a href="#projects"><i class="fas fa-briefcase"></i> Projects</a>
+    <a href="#contact"><i class="fas fa-envelope"></i> Contact</a>
+  </nav>
+</header>
+
+<section id="about">
+  <h2><i class="fas fa-user-circle"></i> About Me</h2>
+  <div class="slider-container">
+    <div class="slides">
+      <div class="slide active">
+        <span>I am a passionate web developer</span>
+        <span class="slide-number">1/4</span>
+      </div>
+      <div class="slide">
+        <span>Specializing in JavaScript & Web Design</span>
+        <span class="slide-number">2/4</span>
+      </div>
+      <div class="slide">
+        <span>Creating beautiful & responsive websites</span>
+        <span class="slide-number">3/4</span>
+      </div>
+      <div class="slide">
+        <span>Always learning & growing 🚀</span>
+        <span class="slide-number">4/4</span>
+      </div>
+    </div>
+    <div class="slider-controls">
+      <button class="slide-btn" onclick="prevSlide()"><i class="fas fa-chevron-left"></i></button>
+      <button class="slide-btn" onclick="nextSlide()"><i class="fas fa-chevron-right"></i></button>
+    </div>
+    <div class="dots">
+      <span class="dot active" onclick="currentSlide(1)"></span>
+      <span class="dot" onclick="currentSlide(2)"></span>
+      <span class="dot" onclick="currentSlide(3)"></span>
+      <span class="dot" onclick="currentSlide(4)"></span>
+    </div>
+  </div>
+  <button class="btn" onclick="changeText()"><i class="fas fa-edit"></i> Update Bio</button>
+</section>
+
+<section id="projects">
+  <h2><i class="fas fa-folder-open"></i> Projects</h2>
+  <div class="projects-container">
+    <div class="project">
+      <div class="project-icon"><i class="fas fa-hospital"></i></div>
+      <h3>Pharmacy Management System</h3>
+      <p>A comprehensive management system for pharmacies built with multiple technologies for backend, frontend, and mobile platforms.</p>
+      <div style="margin-top: 15px; text-align: left; background: rgba(255,255,255,0.05); padding: 10px; border-radius: 5px;">
+        <p style="font-size: 0.9em; margin: 5px 0;"><strong>Tech Stack:</strong></p>
+        <p style="font-size: 0.85em; margin: 5px 0;"><i class="fas fa-check-circle"></i> Javascript</p>
+        <p style="font-size: 0.85em; margin: 5px 0;"><i class="fas fa-check-circle"></i> C Language</p>
+        <p style="font-size: 0.85em; margin: 5px 0;"><i class="fas fa-check-circle"></i> Flutter & Dart</p>
+      </div>
+      <button class="btn" style="margin-top: 15px;"><i class="fas fa-arrow-right"></i> View More</button>
+    </div>
+    <div class="project">
+      <div class="project-icon"><i class="fas fa-wand-magic-sparkles"></i></div>
+      <h3>AI PPT Maker</h3>
+      <p>An intelligent PowerPoint presentation generator powered by AI to create professional presentations automatically.</p>
+      <div style="margin-top: 15px; text-align: left; background: rgba(255,255,255,0.05); padding: 10px; border-radius: 5px;">
+        <p style="font-size: 0.9em; margin: 5px 0;"><strong>Tech Stack:</strong></p>
+        <p style="font-size: 0.85em; margin: 5px 0;"><i class="fas fa-check-circle"></i> Bootstrap</p>
+        <p style="font-size: 0.85em; margin: 5px 0;"><i class="fas fa-check-circle"></i> Javascript</p>
+      </div>
+      <button class="btn" style="margin-top: 15px;"><i class="fas fa-arrow-right"></i> View More</button>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2><i class="fas fa-paper-plane"></i> Contact Me</h2>
+  <p style="font-size: 1.1em; margin-bottom: 20px;">8624837074</p>
+  <div class="contact-buttons">
+    <button class="icon-btn" title="Email" onclick="window.location.href='mailto:maratheswaraj16@gmail.com'"><i class="fas fa-envelope"></i></button>
+    <button class="icon-btn" title="LinkedIn" onclick="window.open('https://www.linkedin.com/in/swaraj-marathe-992bba377/', '_blank')"><i class="fab fa-linkedin"></i></button>
+    <button class="icon-btn" title="GitHub" onclick="window.open('https://github.com/SwarajMarathe', '_blank')"><i class="fab fa-github"></i></button>
+  </div>
+</section>
+
+<footer>
+  <p><i class="fas fa-copyright"></i> 2026 My Portfolio. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
